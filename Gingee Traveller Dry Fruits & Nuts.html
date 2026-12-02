@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gingee Traveller Dry Fruits &amp; Nuts</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#fbf6ef; --bg2:#f5ebdf; --card:#fffaf3; --line:#e6d0b8;
+  --ink:#2b1a10; --soft:#5a3720; --mid:#8a5a36; --hero:#2b1a10; --herotxt:#f5ebdf; --accent:#c9a27c;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1f130b; --bg2:#2b1a10; --card:#33200f; --line:#5a3720;
+    --ink:#f5ebdf; --soft:#e6d0b8; --mid:#c9a27c; --hero:#150c06; --herotxt:#f5ebdf; --accent:#c9a27c;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1f130b; --bg2:#2b1a10; --card:#33200f; --line:#5a3720;
+  --ink:#f5ebdf; --soft:#e6d0b8; --mid:#c9a27c; --hero:#150c06; --herotxt:#f5ebdf; --accent:#c9a27c;
+  color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--hero);color:var(--herotxt)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.brand{font-family:"Fraunces",serif;font-weight:700;font-size:19px;text-decoration:none}
+nav{display:flex;gap:20px;font-size:15px}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;text-decoration:underline}
+@media(max-width:620px){nav a:not(.keep){display:none}}
+
+.hero{background:var(--hero);color:var(--herotxt);padding:64px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(38px,6.2vw,72px);font-weight:700;letter-spacing:-.02em}
+.hero p.q{font-size:19px;max-width:30em;margin:22px 0 30px;color:var(--accent)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--accent);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill{background:var(--accent);color:#2b1a10}
+.btn.line{color:var(--herotxt)}
+.hero .art{padding-bottom:0;align-self:end}
+.hero .art svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:44px}}
+
+.strip{background:var(--accent);color:#2b1a10;font-family:"Fraunces",serif;font-weight:700}
+.strip .wrap{display:flex;gap:10px 34px;flex-wrap:wrap;justify-content:center;padding:14px 22px;font-size:17px}
+
+section{padding:76px 0}
+section.alt{background:var(--bg2)}
+.head{max-width:38em;margin-bottom:38px}
+.head h2{font-size:clamp(30px,4.4vw,46px)}
+.head p{color:var(--soft);margin:12px 0 0}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:20px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
+.card .pic{background:var(--bg2);border-radius:16px;aspect-ratio:4/3;display:grid;place-items:center;margin-bottom:16px;color:var(--soft)}
+.card .pic svg{width:62%;height:auto}
+.card h3{font-size:23px}
+.card p{margin:6px 0 16px;color:var(--soft);font-size:15.5px;flex:1}
+.card a{font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--accent);align-self:flex-start}
+.card a:hover{border-color:var(--ink)}
+
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+blockquote{margin:0;padding:6px 0 6px 22px;border-left:4px solid var(--accent);font-family:"Fraunces",serif;font-size:24px;line-height:1.3}
+blockquote small{display:block;margin-top:10px;font-family:"DM Sans",sans-serif;font-size:15px;color:var(--mid)}
+
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.why div{border-top:3px solid var(--ink);padding-top:14px}
+.why h3{font-size:22px;margin-bottom:6px}
+.why p{margin:0;color:var(--soft);font-size:16px}
+
+.contact{background:var(--hero);color:var(--herotxt)}
+.contact .box{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.contact .box{grid-template-columns:1fr}}
+.contact h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:14px}
+.contact p{margin:0 0 10px;color:var(--herotxt);opacity:.9}
+.contact .lbl{font-weight:700;color:var(--accent);margin-top:20px;display:block}
+.contact .num{font-family:"Fraunces",serif;font-size:34px;font-weight:700;text-decoration:none}
+footer{background:var(--hero);color:var(--herotxt);border-top:1px solid #5a3720;padding:22px 0 30px;text-align:center;font-size:14px;opacity:.95}
+
+.float{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:8;background:var(--accent);color:#2b1a10;border-radius:999px;padding:14px 20px;font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center;box-shadow:0 6px 20px rgba(43,26,16,.35)}
+.float:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion: no-preference){
+  .hero .art svg{animation:rise .9s ease-out both}
+  @keyframes rise{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="almond" viewBox="0 0 100 100"><path d="M50 8C72 22 84 50 62 90 58 95 42 95 38 90 16 50 28 22 50 8Z" fill="currentColor"/><path d="M50 22C54 44 54 66 50 84" stroke="var(--card)" stroke-width="3" fill="none" opacity=".5"/></symbol>
+    <symbol id="cashew" viewBox="0 0 100 100"><path d="M78 14C96 28 92 66 66 84 44 98 20 88 14 68 12 60 20 56 28 62 40 72 56 68 66 54 76 40 62 26 78 14Z" fill="currentColor"/></symbol>
+    <symbol id="pista" viewBox="0 0 100 100"><ellipse cx="50" cy="52" rx="30" ry="40" fill="currentColor"/><path d="M50 12C44 34 44 66 50 92" stroke="var(--card)" stroke-width="4" fill="none" opacity=".6"/><ellipse cx="50" cy="56" rx="14" ry="24" fill="var(--bg2)" opacity=".55"/></symbol>
+    <symbol id="walnut" viewBox="0 0 100 100"><circle cx="50" cy="52" r="40" fill="currentColor"/><path d="M50 12C40 30 60 40 50 56 40 70 58 80 50 92" stroke="var(--card)" stroke-width="4" fill="none" opacity=".6"/><path d="M24 34C34 40 30 52 26 62M76 34C66 40 70 52 74 62" stroke="var(--card)" stroke-width="3" fill="none" opacity=".4"/></symbol>
+    <symbol id="raisin" viewBox="0 0 100 100"><ellipse cx="34" cy="38" rx="20" ry="13" transform="rotate(-25 34 38)" fill="currentColor"/><ellipse cx="66" cy="42" rx="20" ry="13" transform="rotate(20 66 42)" fill="currentColor" opacity=".8"/><ellipse cx="48" cy="72" rx="22" ry="13" transform="rotate(-8 48 72)" fill="currentColor" opacity=".9"/></symbol>
+    <symbol id="date" viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="24" ry="40" transform="rotate(30 50 50)" fill="currentColor"/><path d="M34 26C48 44 58 60 68 78" stroke="var(--card)" stroke-width="3" fill="none" opacity=".4"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Gingee Traveller</a>
+    <nav>
+      <a href="#products">Our nuts</a>
+      <a href="#why">Why us</a>
+      <a href="#visit">Visit</a>
+      <a class="keep" href="https://wa.me/919655961826" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Gingee Traveller Dry Fruits &amp; Nuts</h1>
+      <p class="q">A handful of goodness every day. Fresh, crunchy nuts and dry fruits from the heart of Gingee.</p>
+      <div class="btns">
+        <a class="btn fill" href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20order%20nuts%20and%20dry%20fruits." target="_blank" rel="noopener"><svg width="22" height="22"><use href="#wa"/></svg>Order on WhatsApp</a>
+        <a class="btn line" href="tel:+919655961826">Call 96559 61826</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 320">
+        <g color="#c9a27c">
+          <use href="#walnut" x="40" y="130" width="150" height="150"/>
+          <use href="#cashew" x="190" y="60" width="120" height="120" color="#e6d0b8"/>
+          <use href="#almond" x="250" y="170" width="130" height="130" color="#8a5a36"/>
+          <use href="#pista" x="130" y="20" width="100" height="100" color="#e6d0b8"/>
+          <use href="#almond" x="20" y="40" width="90" height="90" color="#8a5a36"/>
+          <use href="#raisin" x="150" y="210" width="110" height="110" color="#5a3720"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="strip"><div class="wrap"><span>Fresh stock</span><span>Quality picked</span><span>Gift boxes available</span><span>Order by WhatsApp</span></div></div>
+
+<section id="products">
+  <div class="wrap">
+    <div class="head">
+      <h2>Pick your crunch</h2>
+      <p>Tap any item to ask for today’s price and availability on WhatsApp.</p>
+    </div>
+    <div class="grid">
+      <article class="card"><div class="pic"><svg><use href="#almond"/></svg></div><h3>Almonds</h3><p>Rich, sweet and full of vitamin E. A smart start to any morning.</p><a href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20know%20the%20price%20of%20Almonds." target="_blank" rel="noopener">Ask price</a></article>
+      <article class="card"><div class="pic"><svg><use href="#cashew"/></svg></div><h3>Cashews</h3><p>Soft, buttery and mildly sweet. Perfect for snacking and festival sweets.</p><a href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20know%20the%20price%20of%20Cashews." target="_blank" rel="noopener">Ask price</a></article>
+      <article class="card"><div class="pic"><svg><use href="#pista"/></svg></div><h3>Pistachios</h3><p>Lightly salted or plain. Fun to crack, hard to stop eating.</p><a href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20know%20the%20price%20of%20Pistachios." target="_blank" rel="noopener">Ask price</a></article>
+      <article class="card"><div class="pic"><svg><use href="#walnut"/></svg></div><h3>Walnuts</h3><p>Brain-shaped and packed with omega-3. Great with oats or on their own.</p><a href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20know%20the%20price%20of%20Walnuts." target="_blank" rel="noopener">Ask price</a></article>
+      <article class="card"><div class="pic"><svg><use href="#raisin"/></svg></div><h3>Raisins</h3><p>Plump and naturally sweet. A healthy answer to a sugar craving.</p><a href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20know%20the%20price%20of%20Raisins." target="_blank" rel="noopener">Ask price</a></article>
+      <article class="card"><div class="pic"><svg><use href="#date"/></svg></div><h3>Dates</h3><p>Soft, caramel-like and full of energy. Ideal for fasting and travel.</p><a href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20know%20the%20price%20of%20Dates." target="_blank" rel="noopener">Ask price</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="quotes">
+      <blockquote>A handful of nuts a day keeps the tiredness away.<small>Our daily promise</small></blockquote>
+      <blockquote>Good health is the best gift you can give.<small>Ask about our gift boxes</small></blockquote>
+      <blockquote>Small bites, big energy.<small>For school, work and every journey</small></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="head"><h2>Why families trust us</h2></div>
+    <div class="why">
+      <div><h3>Fresh every week</h3><p>We keep stock moving, so what you taste is crisp and fragrant.</p></div>
+      <div><h3>Honest quality</h3><p>Every nut is checked by hand. No stale, no broken pieces sold as premium.</p></div>
+      <div><h3>Pack your way</h3><p>Buy 100 grams or a full kilo. Custom gift packs for festivals and weddings.</p></div>
+      <div><h3>Easy ordering</h3><p>Send a WhatsApp message and we will confirm price and pickup.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="visit">
+  <div class="wrap box">
+    <div>
+      <h2>Visit our shop</h2>
+      <span class="lbl">Address</span>
+      <p>Gingee Traveller Dry Fruits &amp; Nuts<br>Kaarnika Complex, Tindivanam Road,<br>Gingee Block, Villupuram District,<br>Gingee, Tamil Nadu 604202</p>
+      <a class="btn line" style="margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Kaarnika+Complex+Tindivanam+Road+Gingee+604202" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+    <div>
+      <h2>Order today</h2>
+      <span class="lbl">Call or WhatsApp</span>
+      <a class="num" href="tel:+919655961826">96559 61826</a>
+      <p style="margin-top:16px">Tell us what you need and how much. We will reply with the price and when you can collect.</p>
+      <a class="btn fill" href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20order%20nuts%20and%20dry%20fruits." target="_blank" rel="noopener"><svg width="22" height="22"><use href="#wa"/></svg>Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© Gingee Traveller Dry Fruits &amp; Nuts, Gingee, Villupuram</footer>
+
+<a class="float" href="https://wa.me/919655961826?text=Hello%2C%20I%20want%20to%20order%20nuts%20and%20dry%20fruits." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="24" height="24"><use href="#wa"/></svg>WhatsApp</a>
+</body>
+</html>
